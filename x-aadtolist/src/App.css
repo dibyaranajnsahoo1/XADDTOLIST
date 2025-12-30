@@ -1,0 +1,21 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.search {
+  padding: 0.5rem;
+  border-radius: 5px;
+  margin: 10px;
+  width: 600px;
+}
+
+.addbtn {
+  padding: 0.5rem;
+  background-color: blue;
+  color: white;
+  border-radius: 10px;
+}
